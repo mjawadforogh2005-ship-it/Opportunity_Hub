@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:34:40.570Z",
+ "updated": "2026-12-03T13:57:13.711Z",
  "items": [
   {
    "n": "بورسیه ترکیه (Türkiye Bursları)",
@@ -74,60 +74,148 @@
    "pinned": true
   },
   {
-   "n": "TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded)",
-   "u": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
-   "d": "2026-12-01",
-   "s": "Opportunities for Africans",
+   "n": "Bocconi University PhD Fellowships for International Students",
+   "u": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/",
+   "d": "2026-12-02",
+   "s": "Scholars4Dev",
    "c": "",
-   "l": "لیسانس، دکترا"
+   "l": "دکترا"
   },
   {
-   "n": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
-   "u": "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/",
-   "d": "2026-12-01",
+   "n": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+   "u": "https://www.opportunitiesforafricans.com/world-press-institute-fellowship-program-2027/",
+   "d": "2026-12-02",
    "s": "Opportunities for Africans",
    "c": "امریکا",
    "l": ""
   },
   {
-   "n": "The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa.",
-   "u": "https://www.opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa/",
-   "d": "2026-12-01",
+   "n": "ISHR Human Rights Defenders Advocacy Programme 2027 for Human Rights Defenders (Scholarships Available)",
+   "u": "https://www.opportunitiesforafricans.com/ishr-human-rights-defenders-advocacy-programme-2027/",
+   "d": "2026-12-02",
    "s": "Opportunities for Africans",
    "c": "",
    "l": ""
   },
   {
-   "n": "The United Nations Economic Commission for Africa (UNECA) Senior Fellowship Programme 2026 for African Professionals (Fully Funded plus USD 8,000 monthly stipend)",
-   "u": "https://www.opportunitiesforafricans.com/the-united-nations-economic-commission-for-africa-uneca-senior-fellowship-programme-2026/",
-   "d": "2026-12-01",
+   "n": "The Office of the High Commissioner for Human Rights (UN OHCHR) Minorities Fellowship Programme 2027 (Fully Funded to Geneva, Switzerland)",
+   "u": "https://www.opportunitiesforafricans.com/the-office-of-the-high-commissioner-for-human-rights-un-ohchr-minorities-fellowship-programme-2027/",
+   "d": "2026-12-02",
    "s": "Opportunities for Africans",
    "c": "",
    "l": ""
   },
   {
-   "n": "The Sankofa Fusion Residency II Program 2027 for emerging and mid-career creatives (Fully Funded to Accra, Ghana)",
-   "u": "https://www.opportunitiesforafricans.com/the-sankofa-fusion-residency-ii-program-2027/",
+   "n": "AmaliTech AWS re/Start Cloud Programme 2027 for Ghanaian tertiary STEM graduates (12-week training programme with Stipends)",
+   "u": "https://www.opportunitiesforafricans.com/amalitech-aws-re-start-cloud-programme-2027-for-ghanaian-tertiary-stem-graduates/",
+   "d": "2026-12-02",
+   "s": "Opportunities for Africans",
+   "c": "",
+   "l": ""
+  },
+  {
+   "n": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa &#038; the United Kingdom (Fully Funded)",
+   "u": "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/",
+   "d": "2026-12-02",
+   "s": "Opportunities for Africans",
+   "c": "بریتانیا",
+   "l": ""
+  },
+  {
+   "n": "SVRI-Kering Foundation Early Career Research Fellowships 2027 for early-career researchers.",
+   "u": "https://www.opportunitiesforafricans.com/svri-kering-foundation-early-career-research-fellowships-2027-for-early-career-researchers/",
+   "d": "2026-12-02",
+   "s": "Opportunities for Africans",
+   "c": "",
+   "l": ""
+  },
+  {
+   "n": "The UNHCR Duolingo University Access Programme 2027 for Bachelor's degrees.",
+   "u": "https://www.opportunitiesforafricans.com/the-unhcr-duolingo-university-access-programme-2027-for-bachelors-degrees/",
+   "d": "2026-12-02",
+   "s": "Opportunities for Africans",
+   "c": "",
+   "l": "لیسانس"
+  },
+  {
+   "n": "JSPS-UNU Postdoctoral Fellowship Programme 2027 for young scholars and policymakers (Fully Funded)",
+   "u": "https://www.opportunitiesforafricans.com/jsps-unu-postdoctoral-fellowship-programme-2027/",
+   "d": "2026-12-02",
+   "s": "Opportunities for Africans",
+   "c": "",
+   "l": "دکترا"
+  },
+  {
+   "n": "New Scholarships in the UK, Flanders, France and the Netherlands",
+   "u": "https://www.scholars4dev.com/new-scholarships-30-november-2026/",
    "d": "2026-11-30",
-   "s": "Opportunities for Africans",
+   "s": "Scholars4Dev",
+   "c": "بریتانیا",
+   "l": ""
+  },
+  {
+   "n": "Top 15+ UK Scholarships for International Students",
+   "u": "https://www.scholars4dev.com/scholarships-in-uk-for-international-students/",
+   "d": "2026-11-30",
+   "s": "Scholars4Dev",
+   "c": "بریتانیا",
+   "l": ""
+  },
+  {
+   "n": "ASBS Global Impact Scholarship",
+   "u": "https://www.scholars4dev.com/asbs-global-impact-scholarship/",
+   "d": "2026-11-30",
+   "s": "Scholars4Dev",
    "c": "",
    "l": ""
   },
   {
-   "n": "The Changemakers for Responsible Tech &#038; AI Programme 2027 for young changemakers (€1,200 Stipend plus Fully Funded Regional Summit)",
-   "u": "https://www.opportunitiesforafricans.com/the-changemakers-for-responsible-tech-ai-programme-2027/",
+   "n": "Ruth First Scholarship for Southern Africans at Durham University",
+   "u": "https://www.scholars4dev.com/ruth-first-scholarships-for-southern-africans-at-durham-university/",
    "d": "2026-11-30",
-   "s": "Opportunities for Africans",
+   "s": "Scholars4Dev",
+   "c": "",
+   "l": "ماستر"
+  },
+  {
+   "n": "LSE PhD Studentships for International Students",
+   "u": "https://www.scholars4dev.com/lse-phd-studentships/",
+   "d": "2026-11-30",
+   "s": "Scholars4Dev",
+   "c": "",
+   "l": "دکترا"
+  },
+  {
+   "n": "New Scholarships at Oxford, NTU, Stockholm and Geneva",
+   "u": "https://www.scholars4dev.com/new-scholarships-23-november-2026/",
+   "d": "2026-11-23",
+   "s": "Scholars4Dev",
    "c": "",
    "l": ""
   },
   {
-   "n": "The Merck Group Innovation Cup 2027 for postgraduate students Worldwide (€25,000 prize and fully funded trip to Darmstadt, Germany)",
-   "u": "https://www.opportunitiesforafricans.com/merck-group-innovation-cup-2027-for-postgraduate-studentts/",
-   "d": "2026-11-30",
-   "s": "Opportunities for Africans",
-   "c": "آلمان",
+   "n": "Top 20+ Scholarships in Sweden for International Students",
+   "u": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
+   "d": "2026-11-23",
+   "s": "Scholars4Dev",
+   "c": "سویډن",
    "l": ""
+  },
+  {
+   "n": "Geneva Academy Scholarships for LLM Programmes in International Humanitarian Law and Human Rights",
+   "u": "https://www.scholars4dev.com/geneva-academy-of-international-humanitarian-law-and-human-rights-scholarships/",
+   "d": "2026-11-23",
+   "s": "Scholars4Dev",
+   "c": "",
+   "l": ""
+  },
+  {
+   "n": "Stockholm University Scholarships for International Students",
+   "u": "https://www.scholars4dev.com/stockholm-university-scholarships/",
+   "d": "2026-11-23",
+   "s": "Scholars4Dev",
+   "c": "",
+   "l": "ماستر"
   }
  ]
 }
