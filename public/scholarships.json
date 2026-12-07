@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:49:31.219Z",
+ "updated": "2026-12-07T17:40:28.164Z",
  "items": [
   {
    "n": "بورسیه ترکیه (Türkiye Bursları)",
@@ -72,6 +72,38 @@
    "u": "https://www.studyinkorea.go.kr",
    "s": "کانون فرصت‌ها",
    "pinned": true
+  },
+  {
+   "n": "New Scholarships in Australia, Korea, Denmark and the Commonwealth",
+   "u": "https://www.scholars4dev.com/new-scholarships-in-australia-korea-denmark-and-the-commonwealth/",
+   "d": "2026-12-07",
+   "s": "Scholars4Dev",
+   "c": "کوریا",
+   "l": "لیسانس، ماستر، دکترا"
+  },
+  {
+   "n": "Top 10+ Scholarships in Australia for International Students",
+   "u": "https://www.scholars4dev.com/australia-scholarships/",
+   "d": "2026-12-07",
+   "s": "Scholars4Dev",
+   "c": "آسترالیا",
+   "l": ""
+  },
+  {
+   "n": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
+   "u": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
+   "d": "2026-12-07",
+   "s": "Opportunities for Africans",
+   "c": "",
+   "l": ""
+  },
+  {
+   "n": "Islamic Development Bank (IsDB) Undergraduate, Masters &#038; PhD Scholarship Programme 2027/2028 (Fully Funded)",
+   "u": "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028/",
+   "d": "2026-12-07",
+   "s": "Opportunities for Africans",
+   "c": "",
+   "l": "لیسانس، ماستر، دکترا"
   },
   {
    "n": "WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend)",
@@ -176,22 +208,6 @@
    "s": "Scholars4Dev",
    "c": "سویډن",
    "l": ""
-  },
-  {
-   "n": "Geneva Academy Scholarships for LLM Programmes in International Humanitarian Law and Human Rights",
-   "u": "https://www.scholars4dev.com/geneva-academy-of-international-humanitarian-law-and-human-rights-scholarships/",
-   "d": "2026-11-23",
-   "s": "Scholars4Dev",
-   "c": "",
-   "l": ""
-  },
-  {
-   "n": "Stockholm University Scholarships for International Students",
-   "u": "https://www.scholars4dev.com/stockholm-university-scholarships/",
-   "d": "2026-11-23",
-   "s": "Scholars4Dev",
-   "c": "",
-   "l": "ماستر"
   }
  ]
 }
