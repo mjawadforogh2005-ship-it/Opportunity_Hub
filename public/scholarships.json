@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:44:21.533Z",
+ "updated": "2026-12-14T23:39:48.376Z",
  "items": [
   {
    "n": "بورسیه ترکیه (Türkiye Bursları)",
@@ -74,6 +74,30 @@
    "pinned": true
   },
   {
+   "n": "New Scholarships in the Netherlands, Korea, Singapore and Sweden",
+   "u": "https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden/",
+   "d": "2026-12-14",
+   "s": "Scholars4Dev",
+   "c": "کوریا",
+   "l": "لیسانس، ماستر، دکترا"
+  },
+  {
+   "n": "Top 10+ Scholarships in the Netherlands for International Students",
+   "u": "https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students/",
+   "d": "2026-12-14",
+   "s": "Scholars4Dev",
+   "c": "هالند",
+   "l": ""
+  },
+  {
+   "n": "ASEAN Undergraduate Scholarships at National University of Singapore",
+   "u": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+   "d": "2026-12-14",
+   "s": "Scholars4Dev",
+   "c": "",
+   "l": "لیسانس"
+  },
+  {
    "n": "The CREATE Regional Journalist Resilience Training Program 2027 for Southern African Journalists (Fully Funded to Johannesburg, South Africa)",
    "u": "https://www.opportunitiesforafricans.com/the-create-regional-journalist-resilience-training-program-2027/",
    "d": "2026-12-11",
@@ -111,14 +135,6 @@
    "d": "2026-12-11",
    "s": "Opportunities for Africans",
    "c": "",
-   "l": ""
-  },
-  {
-   "n": "The TechLeaders: Critical Emerging Technologies Exchange Programme 2027 for Emerging Technology Professionals (Fully Funded to the United States)",
-   "u": "https://www.opportunitiesforafricans.com/the-techleaders-critical-emerging-technologies-exchange-programme-2027/",
-   "d": "2026-12-10",
-   "s": "Opportunities for Africans",
-   "c": "امریکا",
    "l": ""
   },
   {
@@ -176,30 +192,6 @@
    "s": "Scholars4Dev",
    "c": "بریتانیا",
    "l": ""
-  },
-  {
-   "n": "ASBS Global Impact Scholarship",
-   "u": "https://www.scholars4dev.com/asbs-global-impact-scholarship/",
-   "d": "2026-11-30",
-   "s": "Scholars4Dev",
-   "c": "",
-   "l": ""
-  },
-  {
-   "n": "Ruth First Scholarship for Southern Africans at Durham University",
-   "u": "https://www.scholars4dev.com/ruth-first-scholarships-for-southern-africans-at-durham-university/",
-   "d": "2026-11-30",
-   "s": "Scholars4Dev",
-   "c": "",
-   "l": "ماستر"
-  },
-  {
-   "n": "LSE PhD Studentships for International Students",
-   "u": "https://www.scholars4dev.com/lse-phd-studentships/",
-   "d": "2026-11-30",
-   "s": "Scholars4Dev",
-   "c": "",
-   "l": "دکترا"
   }
  ]
 }
